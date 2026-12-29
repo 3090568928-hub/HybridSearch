@@ -1,0 +1,11 @@
+[project]
+name = "hybridsearch"
+version = "1.0.0"
+description = "Pure NumPy bilingual offline hybrid semantic search with Int8 JL vectors & RRF"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+dependencies = ["numpy>=1.26"]
+
+[project.scripts]
+hybridsearch = "hybrid_search:main"
